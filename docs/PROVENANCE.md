@@ -1,0 +1,3 @@
+# Provenance
+
+W3C WAI official [Sortable Table Example](https://www.w3.org/WAI/ARIA/apg/patterns/table/examples/sortable-table/) and [Tables Tutorial](https://www.w3.org/WAI/tutorials/tables/) were consulted solely to understand native table structure, captions, header buttons and active aria-sort. Implementation is independent. The official public Framer [Catalogue listing](https://www.framer.com/marketplace/templates/catalogue/) supplied only broad function-first archive hierarchy ideas; no template, code, fonts, art or copy were obtained or reused. All eight specimen rows, SVG and writing are original invented material. No external record, commercial operation, W3C or Framer affiliation, certification or license grant is implied.

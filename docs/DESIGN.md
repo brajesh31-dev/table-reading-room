@@ -1,0 +1,3 @@
+# Art direction
+
+The fictional reading room uses warm cataloguing paper, dark marine-green ink and restrained teal registration. Original illustration depicts eight invented specimen index slips, not real products. Large quiet serif headings and compact mono catalogue labels establish the editorial feeling. The bench exposes actual semantic table rows with striped reading guides, explicit direction markers, optional-field controls and succinct receipts. On mobile both sections stack; the native table sits in a width-bounded horizontal scrolling wrapper if necessary, preserving row/column semantics. Styling does not alter DOM sort order. Reduced-motion preference removes the small button transitions.

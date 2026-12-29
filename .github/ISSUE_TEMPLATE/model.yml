@@ -1,0 +1,15 @@
+name: Table model discrepancy
+description: Report a synthetic sorting or column projection discrepancy
+body:
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Fixture, sort direction, visible fields and priority
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Expected versus actual specimen order
+    validations:
+      required: true

@@ -1,0 +1,5 @@
+# Verification
+
+The independent bucket-extraction oracle checks all 24 optional column permutations, 16 visibility subsets, and eleven active-sort/direction choices (4,224 settings, including normalized hidden-sort choices). It checks projected column order, full row identities and normalization. A separate exhaustive test uses all 1,024 five-row synthetic assignments from null, zero, two and seven under both sort directions (2,048 comparisons). Additional tests cover exact opening index sequences, equal-value ties, null-last behavior, hidden active-sort reset, undo, hidden priority, permanent row-header column, bounded history and malformed controls.
+
+The real Chromium suite targets 1280, 768, 390 and 320 CSS pixels with standard/reduced motion. It checks actual native headers and each row's column projection, header-keyboard sorting and focus, single aria-sort state, null labels, visibility checkbox, undo, touch priority movement, hidden-column show/hide, reset and all-optional-hidden state. It also checks artwork loading, no page overflow, no external requests and custom 404. Hosted workflow success is recorded separately only after observation.

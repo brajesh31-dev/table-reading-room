@@ -1,0 +1,13 @@
+name: Native table interface
+description: Report an interaction or layout discrepancy
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: Synthetic sample steps and expected result
+    validations:
+      required: true
+  - type: input
+    id: context
+    attributes:
+      label: Viewport width, input method and motion

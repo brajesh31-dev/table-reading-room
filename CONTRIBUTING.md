@@ -1,0 +1,3 @@
+# Contributing
+
+Supply the fixed synthetic rows and relevant header sort, direction, priority and visibility settings, then expected versus actual row or cell order. Add a focused independent model regression and actual browser assertion. Run the Node tests and, when available, the pinned browser contract at the target widths and motion settings. Preserve native scoped table semantics, focus, null-last and fixed-source ties, real projected cells, local operation and original art. Do not submit real inventory, personal records or copied templates. Document only actual verification; report security issues privately.

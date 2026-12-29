@@ -1,0 +1,3 @@
+# Security and privacy
+
+Report vulnerabilities privately if repository vulnerability reporting is available. Do not submit personal data, credentials or public exploit details. The fixed catalogue contains no real records. Its runtime accepts only bounded column identifiers, boolean visibility and sort directions; all data remains in memory. DOM cells use textContent rather than injected markup. Same-origin content security policy restricts scripts, styles and images, and prohibits object embedding, forms and base changes. Workflow actions are pinned. Browser checks assert no outside requests. Maintain these privacy boundaries and avoid adding persistence, external records or third-party scripts without distinct review.
